@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folio — A Journal of Ideas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="masthead">
+        <span class="masthead-issue">Vol. IV · 2026</span>
+        <a href="#" class="masthead-logo">Folio</a>
+        <nav class="header-nav">
+          <a href="#">About</a>
+          <a href="#">Newsletter</a>
+          <a href="#" class="btn-subscribe">Subscribe</a>
+        </nav>
+      </div>
+      <div class="header-bottom">
+        <div class="search-wrapper">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search entries..." autocomplete="off" />
+          <button class="search-clear" id="searchClear" aria-label="Clear filters">×</button>
+        </div>
+        <p class="header-tagline">Ideas worth reading, stories worth sharing.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="heroSection">
+    <div class="hero-inner">
+      <div class="hero-meta-row">
+        <span class="hero-eyebrow">Featured Entry</span>
+        <div class="hero-badges">
+          <span class="hero-readtime">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            8 min read
+          </span>
+        </div>
+      </div>
+      <h1 class="hero-title">The Quiet Collapse of the Attention Economy — and What Comes Next</h1>
+      <p class="hero-excerpt">For two decades, we handed over our most finite resource without question. Now, a generation raised on algorithmic feeds is quietly building a different relationship with their own minds.</p>
+      <div class="hero-footer">
+        <div class="author-badge">
+          <div class="author-avatar">MR</div>
+          <div class="author-info">
+            <span class="author-name">Maya Reinholt</span>
+            <span class="author-date">June 18, 2026</span>
+          </div>
+        </div>
+        <a href="#" class="read-more-btn">
+          <span>Read Manuscript</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image-col">
+      <div class="hero-image-frame">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" class="hero-editorial-img" alt="Featured Story Narrative Artwork" />
+        <div class="hero-image-caption">Visual curation via Elias Voss</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tag-nav-wrapper" id="tagNavWrapper">
+    <div class="tag-nav-inner">
+      <div class="tag-nav-scroll">
+        <button class="tag-btn active" data-tag="All">All</button>
+        <button class="tag-btn" data-tag="Tech">Tech</button>
+        <button class="tag-btn" data-tag="Design">Design</button>
+        <button class="tag-btn" data-tag="Career">Career</button>
+        <button class="tag-btn" data-tag="Lifestyle">Lifestyle</button>
+        <button class="tag-btn" data-tag="Culture">Culture</button>
+        <button class="tag-btn" data-tag="Science">Science</button>
+      </div>
+      <div class="article-count-label">
+        <span id="articleCount">0</span> volumes loaded
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content">
+
+    <div class="empty-state" id="emptyState" hidden>
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <h3>Zero Results Returned</h3>
+      <p>Adjust your text filtering matrix parameters or query line items.</p>
+      <button class="reset-btn" id="resetBtn">Reset Viewport</button>
+    </div>
+
+    <div class="articles-grid" id="articlesGrid">
+      </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Folio</span>
+          <p class="footer-tagline">A journal of ideas for curious minds.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Index</h4>
+            <a href="#">Tech</a>
+            <a href="#">Design</a>
+            <a href="#">Career</a>
+            <a href="#">Lifestyle</a>
+          </div>
+          <div class="footer-col">
+            <h4>Institutional</h4>
+            <a href="#">About</a>
+            <a href="#">Write for Us</a>
+            <a href="#">Newsletter</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-rule"></div>
+      <div class="footer-bottom">
+        <p>© 2026 Folio. Structured with premium intent.</p>
+        <p>Vol. IV</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
